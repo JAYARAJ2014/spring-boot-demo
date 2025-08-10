@@ -1,0 +1,6 @@
+time-api:
+  baseUrl: "http://worldtimeapi.org/api/timezone"
+  continent: "America"
+
+server:
+  port: 9090
